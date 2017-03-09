@@ -5,3 +5,4 @@ bambooBSC是一套平衡計分卡軟體，何為平衡計分卡? 可以參考一
 平衡計分卡, 可以參考一本很好的書:
 **策略校準**：應用平衡計分卡創造組織最佳綜效 **Alignment**: Using the Balanced Scorecard to Create Corporate Synergies
 
+![策略校準 應用平衡計分卡創造組織最佳綜效 Alignment: Using the Balanced Scorecard to Create Corporate Synergies](http://cdn.cite.com.tw/images/f/FP2130X.jpg)
